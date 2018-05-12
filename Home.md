@@ -10,6 +10,7 @@
     * [GMS1](https://docs.yoyogames.com/source/dadiospice/000_using%20gamemaker/004_the%20graphical%20user%20interface.html)
     * [GMS1 first game tutorial](https://github.com/WWWcool/GMS/wiki/Getting-Started-GMS1)
     * [GMS2](https://docs2.yoyogames.com/source/_build/1_overview/2_quick_start/3_workspaces.html)
+    * [GMS2 first game tutorial](https://www.yoyogames.com/learn)
   * [Уроки по GML](http://forum.hellroom.ru/index.php?board=65.0)
     
 
