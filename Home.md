@@ -12,7 +12,7 @@
     * [GMS2 first game tutorial](https://www.yoyogames.com/learn)
   * [Уроки по GML](http://forum.hellroom.ru/index.php?board=65.0)
 * Учебный курс часть 1
-  * Задача курса
+  * [Задача курса](https://github.com/WWWcool/GMS/wiki/%D0%97%D0%B0%D0%B4%D0%B0%D1%87%D0%B0-%D0%BA%D1%83%D1%80%D1%81%D0%B0)
   * Теоретическая часть
     * Обзор необходимых механик
     * Системный подход к разработке
