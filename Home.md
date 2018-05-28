@@ -24,10 +24,7 @@
 
 * Мини-игра про сбор объектов на время ["Играть в браузере"](https://wwwcool.github.io/GMSpart1BallGame/) 
   * [Этап 0. Вступление](https://github.com/WWWcool/GMS/wiki/%D0%9C%D0%B8%D0%BD%D0%B8-%D0%B8%D0%B3%D1%80%D0%B0-(%D0%A1%D0%B1%D0%BE%D1%80-%D0%BC%D1%8F%D1%87%D0%B5%D0%B9)-%D0%92%D1%81%D1%82%D1%83%D0%BF%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5)
-  * [Этап 1. Базовые механики](https://github.com/WWWcool/GMS/wiki/%D0%9C%D0%B8%D0%BD%D0%B8-%D0%B8%D0%B3%D1%80%D0%B0-(%D0%A1%D0%B1%D0%BE%D1%80-%D0%BC%D1%8F%D1%87%D0%B5%D0%B9).-%D0%AD%D1%82%D0%B0%D0%BF-1.) 
-        
-        * [Этап 2.](https://github.com/WWWcool/GMS/wiki/%D0%9C%D0%B8%D0%BD%D0%B8-%D0%B8%D0%B3%D1%80%D0%B0-(%D0%A1%D0%B1%D0%BE%D1%80-%D0%BC%D1%8F%D1%87%D0%B5%D0%B9).-%D0%AD%D1%82%D0%B0%D0%BF-2.)
-        * [Этап 3.](https://github.com/WWWcool/GMS/wiki/%D0%9C%D0%B8%D0%BD%D0%B8-%D0%B8%D0%B3%D1%80%D0%B0-(%D0%A1%D0%B1%D0%BE%D1%80-%D0%BC%D1%8F%D1%87%D0%B5%D0%B9).-%D0%AD%D1%82%D0%B0%D0%BF-3.)
-        * [Этап 4.](https://github.com/WWWcool/GMS/wiki/%D0%9C%D0%B8%D0%BD%D0%B8-%D0%B8%D0%B3%D1%80%D0%B0-(%D0%A1%D0%B1%D0%BE%D1%80-%D0%BC%D1%8F%D1%87%D0%B5%D0%B9).-%D0%AD%D1%82%D0%B0%D0%BF-4.)
-        * [Ссылка на проект.](https://github.com/WWWcool/GMS/tree/master/Wiki/part_1_mini_game/part_1_mini_game)
-
+  * [Этап 1. Базовые механики](https://github.com/WWWcool/GMS/wiki/%D0%9C%D0%B8%D0%BD%D0%B8-%D0%B8%D0%B3%D1%80%D0%B0-(%D0%A1%D0%B1%D0%BE%D1%80-%D0%BC%D1%8F%D1%87%D0%B5%D0%B9).-%D0%AD%D1%82%D0%B0%D0%BF-1.)
+  * [Этап 2. Таймер, условия поражения.](https://github.com/WWWcool/GMS/wiki/%D0%9C%D0%B8%D0%BD%D0%B8-%D0%B8%D0%B3%D1%80%D0%B0-(%D0%A1%D0%B1%D0%BE%D1%80-%D0%BC%D1%8F%D1%87%D0%B5%D0%B9).-%D0%AD%D1%82%D0%B0%D0%BF-2.)
+  * [Этап 3. Раскрашиваем объекты, усложняем игру](https://github.com/WWWcool/GMS/wiki/%D0%9C%D0%B8%D0%BD%D0%B8-%D0%B8%D0%B3%D1%80%D0%B0-(%D0%A1%D0%B1%D0%BE%D1%80-%D0%BC%D1%8F%D1%87%D0%B5%D0%B9).-%D0%AD%D1%82%D0%B0%D0%BF-3.)
+  * [Этап 4. Базовые программные анимации](https://github.com/WWWcool/GMS/wiki/%D0%9C%D0%B8%D0%BD%D0%B8-%D0%B8%D0%B3%D1%80%D0%B0-(%D0%A1%D0%B1%D0%BE%D1%80-%D0%BC%D1%8F%D1%87%D0%B5%D0%B9).-%D0%AD%D1%82%D0%B0%D0%BF-4.)      
