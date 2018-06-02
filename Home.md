@@ -40,4 +40,4 @@
 
 ![](https://github.com/WWWcool/GMS/blob/master/jams/jam_25_05_result/show_you_game_name.gif)
 
-  * Заготовка для игры 02.06.2018 (играть в браузере!)
+  * Заготовка для игры 02.06.2018 ([играть в браузере!](https://wwwcool.github.io/jam0206/)) ([исходники](https://github.com/WWWcool/GMS/blob/master/jams/jam_02_06_18.yyz)) ![](https://github.com/WWWcool/GMS/blob/master/jams/02_06_demo.gif)
