@@ -22,7 +22,7 @@
 
 ##  Серии уроков по созданию конкретных игр
 
-* Мини-игра про сбор объектов на время ["Играть в браузере"](https://wwwcool.github.io/GMSpart1BallGame/) 
+* Мини-игра про сбор объектов на время ["Играть в браузере"](https://wwwcool.github.io/GMSpart1BallGame/) ![](https://github.com/WWWcool/GMS/blob/master/Wiki/part_1_mini_game/part1_mini_game.gif)
   * [Этап 0. Вступление](https://github.com/WWWcool/GMS/wiki/%D0%9C%D0%B8%D0%BD%D0%B8-%D0%B8%D0%B3%D1%80%D0%B0-(%D0%A1%D0%B1%D0%BE%D1%80-%D0%BC%D1%8F%D1%87%D0%B5%D0%B9)-%D0%92%D1%81%D1%82%D1%83%D0%BF%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5)
   * [Этап 1. Базовые механики](https://github.com/WWWcool/GMS/wiki/%D0%9C%D0%B8%D0%BD%D0%B8-%D0%B8%D0%B3%D1%80%D0%B0-(%D0%A1%D0%B1%D0%BE%D1%80-%D0%BC%D1%8F%D1%87%D0%B5%D0%B9).-%D0%AD%D1%82%D0%B0%D0%BF-1.)
   * [Этап 2. Таймер, условия поражения.](https://github.com/WWWcool/GMS/wiki/%D0%9C%D0%B8%D0%BD%D0%B8-%D0%B8%D0%B3%D1%80%D0%B0-(%D0%A1%D0%B1%D0%BE%D1%80-%D0%BC%D1%8F%D1%87%D0%B5%D0%B9).-%D0%AD%D1%82%D0%B0%D0%BF-2.)
