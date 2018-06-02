@@ -32,6 +32,12 @@
 
 ##  Еженедельные мини игры
 
-  * Заготовка для игры 25.05.2018 ([играть в браузере!](https://wwwcool.github.io/jam2505/))
-    * Лучший участник (играть в браузере!)
+  * Заготовка для игры 25.05.2018 ([играть в браузере!](https://wwwcool.github.io/jam2505/)) ([исходники](https://github.com/WWWcool/GMS/blob/master/jams/jam_25_05_18.yyz))
+
+![](https://github.com/WWWcool/GMS/blob/master/jams/25_05_demo.gif)
+
+  * Лучший участник fatalitiq ([исходники и билд под винду](https://github.com/WWWcool/GMS/tree/master/jams/jam_25_05_result))
+
+![](https://github.com/WWWcool/GMS/blob/master/jams/jam_25_05_result/show_you_game_name.gif)
+
   * Заготовка для игры 02.06.2018 (играть в браузере!)
