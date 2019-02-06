@@ -188,5 +188,5 @@ if (surface_exists(surf))
 
 До новых статей!
 
-Ссылка на discord сервер:  [жми](https://discord.gg/MNEMaZz)
+Ссылка на discord сервер:  [жми](https://discord.gg/5kZhhWD)
 
