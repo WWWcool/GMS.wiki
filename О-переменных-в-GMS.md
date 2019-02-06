@@ -127,5 +127,5 @@ TIMEOFPLAY = 0;
 
 До новых статей!
 
-по традиции, ссылка на Discord сервер: [клац](https://discord.gg/MNEMaZz)
+по традиции, ссылка на Discord сервер: [клац](https://discord.gg/5kZhhWD)
 
