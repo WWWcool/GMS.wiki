@@ -172,5 +172,5 @@ surface_reset_target();
 
 Специально для Русскоязычного комьюнити по GMS
 
-Дискорд сервер: [ссыль](https://discord.gg/MNEMaZz)
+Дискорд сервер: [ссыль](https://discord.gg/5kZhhWD)
 
